@@ -21,9 +21,9 @@ npx sealedrecord verify record.json take.wav
 
 **Latest notes**
 <!-- BLOG-POST-LIST:START -->
+- [Credits were built for a smaller cast](https://juanlentino.com/notes/credits-were-built-for-a-smaller-cast/)
 - [The accent falls off in transit](https://juanlentino.com/notes/the-accent-falls-off-in-transit/)
 - [Will this verify in 2046?](https://juanlentino.com/notes/will-this-verify-in-2046/)
-- [The clock is the weak part](https://juanlentino.com/notes/the-clock-is-the-weak-part/)
 <!-- BLOG-POST-LIST:END -->
 
 **Reading list:** start at the [**provenance hub**](https://juanlentino.com/provenance/): the whole argument, in plain language. Then the papers on SSRN: [Provenance Over Detection](https://ssrn.com/abstract=6402298) · [Provenance as Substrate](https://ssrn.com/abstract=6730343) · [Provenance Without Institutions](https://ssrn.com/abstract=7456638). Or the [**notes**](https://juanlentino.com/notes/): shorter essays on the same questions.
