@@ -21,9 +21,9 @@ npx sealedrecord verify record.json take.wav
 
 **Latest notes**
 <!-- BLOG-POST-LIST:START -->
+- [Latin means three different things](https://juanlentino.com/notes/latin-means-three-different-things/)
 - [The ban failed and the definition held](https://juanlentino.com/notes/the-ban-failed-and-the-definition-held/)
 - [A signed record meets an automated claim](https://juanlentino.com/notes/a-signed-record-meets-an-automated-claim/)
-- [Credits were built for a smaller cast](https://juanlentino.com/notes/credits-were-built-for-a-smaller-cast/)
 <!-- BLOG-POST-LIST:END -->
 
 **Reading list:** start at the [**provenance hub**](https://juanlentino.com/provenance/): the whole argument, in plain language. Then the papers on SSRN: [Provenance Over Detection](https://ssrn.com/abstract=6402298) · [Provenance as Substrate](https://ssrn.com/abstract=6730343) · [Provenance Without Institutions](https://ssrn.com/abstract=7456638). Or the [**notes**](https://juanlentino.com/notes/): shorter essays on the same questions.
